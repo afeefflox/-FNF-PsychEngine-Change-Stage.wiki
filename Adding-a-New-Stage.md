@@ -22,4 +22,7 @@ example: of this code
 **Frequently Asked Questions**
 
 **Q: Is there will be lua stage for preload**
-**A: no, it's hard coding because I try everything it gave me crash :(**
+
+**A: no, it's hard coding because I try everything it gave me crash :( **
+
+(If you want help me that is fine, I will do it a Lua stage version in the future)
