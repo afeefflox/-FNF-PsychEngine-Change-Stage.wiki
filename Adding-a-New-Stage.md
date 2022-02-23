@@ -9,8 +9,11 @@
 3. basically it simple to add  like a `add(your Sprite)` 
 if you want a layer's character
 here are some examples a character can add layers
+
 boyfriend = player
+
 gf
+
 dad = opponent
 
 example: of this code
