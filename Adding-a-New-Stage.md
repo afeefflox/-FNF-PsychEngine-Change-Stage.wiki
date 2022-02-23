@@ -6,7 +6,8 @@
 ![defaultStage](https://user-images.githubusercontent.com/83808420/155300920-543a149b-1515-4592-8c70-4724247ad201.PNG)
 2. name your stage name (just same any engine does :/)
 
-3. basically it simple to add  like a `add(your Sprite)` 
+3. basically it simple to add like a `add(your Sprite)`
+
 if you want a layer's character
 here are some examples a character can add layers
 
