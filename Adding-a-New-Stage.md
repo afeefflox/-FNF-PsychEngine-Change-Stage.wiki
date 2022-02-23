@@ -19,4 +19,7 @@ example: of this code
 [If you don't understand me, go here then about the custom stage :/](https://gamebanana.com/tuts/13798)
 
 
+**Frequently Asked Questions**
 
+**Q: Is there will be lua stage for preload**
+**A: no, it's hard coding because I try everything it gave me crash :(**
